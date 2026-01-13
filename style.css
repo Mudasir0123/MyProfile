@@ -1,0 +1,110 @@
+*{
+  margin:0; padding:0; box-sizing:border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body{
+  background:#07152c;
+  color:#fff;
+  overflow:hidden;
+}
+
+/* CANVAS BG */
+#bg{
+  position:fixed;
+  inset:0;
+  z-index:-1;
+}
+
+/* BUTTON BAR */
+.top-buttons{
+  position:fixed;
+  top:20px;
+  right:30px;
+}
+
+.top-buttons button{
+  margin-left:10px;
+  padding:10px 20px;
+  border-radius:20px;
+  border:none;
+  background:#1f3cff;
+  color:#fff;
+  cursor:pointer;
+  transition:.3s;
+  font-size:14px;
+}
+
+.top-buttons button:hover{
+  background:#4c6fff;
+  box-shadow:0 0 15px rgba(79,115,255,.7);
+}
+
+/* HOME */
+.home{
+  height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.home h1{
+  font-size:3.8rem;
+  letter-spacing:2px;
+}
+
+.skills-line{
+  margin-top:18px;
+  color:#b8c7ff;
+  font-size:1.1rem;
+}
+
+/* MODAL */
+.modal{
+  position:fixed;
+  inset:0;
+  background:rgba(0,0,0,.65);
+  display:none;
+  justify-content:center;
+  align-items:center;
+}
+
+.modal-content{
+  background:rgba(255,255,255,.06);
+  backdrop-filter:blur(14px);
+  padding:30px;
+  border-radius:16px;
+  width:90%;
+  max-width:520px;
+  box-shadow:0 0 30px rgba(79,115,255,.7);
+  animation:pop .4s ease;
+}
+
+@keyframes pop{
+  from{transform:scale(.85);opacity:0}
+  to{transform:scale(1);opacity:1}
+}
+
+.close{
+  float:right;
+  font-size:22px;
+  cursor:pointer;
+  color:#4c6fff;
+}
+.intro{
+  color:#9bb0ff;
+  font-size:1.2rem;
+  letter-spacing:2px;
+  margin-bottom:8px;
+  text-align: left;
+}
+
+.about-text{
+  margin-top:22px;
+  max-width:650px;
+  color:#dbe3ff;
+  font-size:1.05rem;
+  line-height:1.7;
+}
